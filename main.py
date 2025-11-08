@@ -1,0 +1,1 @@
+print("Ziabot is alive!")
